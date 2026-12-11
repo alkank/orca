@@ -23051,6 +23051,8 @@
       "scrollMessageToTop": "Bu mesajı yukarı kaydır",
       "loadingEarlier": "Yükleniyor…",
       "loadEarlier": "Önceki mesajları yükle",
+      "loadEarlierFailed": "Önceki mesajlar yüklenemedi.",
+      "loadEarlierRetry": "Yeniden dene",
       "loadingEarlierMessages": "Önceki mesajlar yükleniyor…",
       "railLabel": "Mesajlarınız",
       "railImageMessage": "Görsel eki",
@@ -23259,6 +23261,7 @@
       "htmlView": "HTML görünümü",
       "htmlViewCode": "Kod",
       "htmlViewPreview": "Önizleme",
+      "htmlViewPreviewWaiting": "Bu kod bloğu tamamlandığında önizleme açılabilir.",
       "context": {
         "unavailable": "Bağlam kullanımı henüz bilinmiyor. Ajanın bir sonraki yanıtından sonra görüntülenebilir.",
         "summary": "Bağlam: {{used}} / {{window}} token (%{{percent}}), son yanıta göre tahmini değer.",
@@ -23346,6 +23349,7 @@
         "noSessionContext": "Sohbet bağlamı yok."
       },
       "dismissDeliveryNotice": "Kapat",
+      "editDeliveryNotice": "Düzenle",
       "addSelectionToChat": "Sohbete ekle",
       "messageNotSent": "Mesaj gönderilmedi",
       "userMessage": {
@@ -23413,6 +23417,9 @@
       "thought": "Düşündü",
       "thoughtForDuration": "{{duration}} boyunca düşündü",
       "explicitChatWsl": "Sohbet WSL'de kullanılamıyor. Ajanı bir terminalde açın.",
+      "explicitChatWslAddHost": "Windows üzerinden açılan WSL klasörlerinde sohbet kullanılamaz. Burada sohbet etmek için dağıtımı WSL ana bilgisayarı olarak ekleyin (Proje ekle → Uzak ana bilgisayar ekle → WSL dağıtımı ekle) veya ajanı terminalde açın.",
+      "explicitChatWslMoveToHost": "Windows üzerinden açılan WSL klasörlerinde sohbet kullanılamaz. Sohbet etmek için projeyi bir WSL ana bilgisayarında çalıştırın veya ajanı terminalde açın.",
+      "explicitChatWslRunAsHost": "{{distro}} dağıtımını ana bilgisayar olarak çalıştır",
       "explicitChatSsh": "Sohbet SSH üzerinden kullanılamıyor. Ajanı bir terminalde açın.",
       "explicitChatWorkspaceAccess": "Orca'nın bu çalışma alanı klasörünü açma izni yok. Klasörün izinlerini kontrol edip yeniden deneyin.",
       "explicitChatUnavailable": "Bu çalışma alanı sohbeti çalıştıramıyor. Ajan kurulumunu kontrol edin veya ajanı bir terminalde açın.",
@@ -23438,6 +23445,9 @@
         "failed": "Bu sohbete devam edilemedi. Yeniden deneyin veya bir mesaj gönderin.",
         "explanation": "Devam ettiğinizde ajan önce son adımının tamamlanıp tamamlanmadığını kontrol eder.",
         "usageLimitExplanation": "Ajandan kaldığı yerden devam etmesini ister. Kullanım sınırı sıfırlandıktan sonra kullanın."
+      },
+      "signIn": {
+        "title": "Sohbete başlamak için {{agent}} oturumunuzu açın"
       },
       "claudeSignIn": {
         "signingIn": "Oturum açılıyor…"
@@ -23488,73 +23498,6 @@
         "sentWithMany": "{{count}} otomasyon sonucuyla birlikte gönderildi",
         "cleared": "Sohbet temizlenmeden önce ulaştı. {{name}} bunu görmeyecek."
       },
-      "githubPeek": {
-        "updated": "{{time}} güncellendi",
-        "oneComment": "1 yorum",
-        "comments": "{{count}} yorum",
-        "unavailable": "Önizleme kullanılamıyor.",
-        "retry": "Yeniden dene",
-        "retryKeyHint": "Önizleme kullanılamıyor. Yeniden denemek için {{key}} tuşuna basın."
-      },
-      "webPeek": {
-        "unavailable": "Bu sayfanın önizlemesi yok."
-      },
-      "workers": {
-        "stopUnconfirmed": "Orca, çalışanın durduğunu doğrulayamadı.",
-        "stopHelperUnconfirmed": "Orca, {{agent}} yardımcılarından birinin durduğunu doğrulayamadı."
-      },
-      "connectorAsker": {
-        "anApp": "Bir uygulama",
-        "directMessage": "{{source}} özel mesajı",
-        "earlierMessages": "Dizideki önceki {{count}} mesaj",
-        "earlierMessages_one": "Dizide önceki {{count}} mesaj",
-        "earlierMessages_other": "Dizideki önceki {{count}} mesaj",
-        "groupMessage": "{{source}} grup mesajı",
-        "label": "{{place}} içindeki {{name}}",
-        "noAccess": "erişim yok",
-        "open": "{{source}} içinde aç",
-        "someone": "Birisi",
-        "via": "{{name}} · {{bot}} aracılığıyla",
-        "you": "Siz"
-      },
-      "botContext": {
-        "soul": "Botun güncellenen kişilik tanımı uygulandı",
-        "memory": "Bellek bu sohbetin dışında düzenlendi"
-      },
-      "botCreated": {
-        "unnamed": "Bot oluşturuldu",
-        "again": "{{name}} kurulumu yeniden başlattı"
-      },
-      "connectorOffer": {
-        "heading": "Bir hizmet bağla",
-        "connectService": "{{service}} hizmetine bağlan",
-        "connected": "Bağlandı",
-        "connectedIn": "Bağlı olduğu yerler: {{places}}",
-        "pausedStatus": "Duraklatıldı",
-        "addOrg": "Kuruluş ekle",
-        "addWorkspace": "Çalışma alanı ekle",
-        "githubAsYou": "Ayrıca gh oturumunuzu kullanarak GitHub’da sizin adınıza çalışabilir.",
-        "linearAsYou": "Ayrıca Orca’daki kendi Linear oturumunuzu kullanarak Linear’da sizin adınıza çalışabilir."
-      },
-      "toolAdded": {
-        "removed": "Kaldırıldı",
-        "remove": "Kaldır",
-        "added": "Eklendi"
-      },
-      "usageLimitAutoContinue": {
-        "cancelFailed": "Otomatik devam iptal edilemedi. Tekrar deneyin.",
-        "scheduled": "Orca bu sohbeti {{time}} saatinde sürdürecek.",
-        "resumeFailed": "Otomatik devam yeniden etkinleştirilemedi. Yeniden deneyin."
-      },
-      "botRequest": {
-        "notSentTo": "Gönderilmeyen:",
-        "asked": "Soru yöneltilen:",
-        "handedTo": "Devredilen:",
-        "paused": "{{bot}} duraklatıldı.",
-        "botsOff": "Botlar kapalı.",
-        "couldNotTake": "{{bot}} işi üstlenemedi."
-      },
-      "creationChatNotOpened": "Worktree'niz hazır ancak sohbet açılamadı. Sohbeti mesajınızla birlikte açmak için yeniden deneyin.",
       "slashCommandDescriptions": {
         "clearConversation": "Sohbeti temizle",
         "clearHistory": "Sohbet geçmişini temizle",
@@ -23684,7 +23627,142 @@
         "modelApplyFailed": "{{value}} modeli uygulanamadı.",
         "effortApplyFailed": "Çaba düzeyi {{value}} olarak ayarlanamadı."
       },
-      "settings": "Sohbet ayarları",
+      "githubPeek": {
+        "updated": "{{time}} güncellendi",
+        "oneComment": "1 yorum",
+        "comments": "{{count}} yorum",
+        "unavailable": "Önizleme kullanılamıyor.",
+        "retry": "Yeniden dene",
+        "retryKeyHint": "Önizleme kullanılamıyor. Yeniden denemek için {{key}} tuşuna basın."
+      },
+      "webPeek": {
+        "unavailable": "Bu sayfanın önizlemesi yok."
+      },
+      "workers": {
+        "stopUnconfirmed": "Orca, çalışanın durduğunu doğrulayamadı.",
+        "stopHelperUnconfirmed": "Orca, {{agent}} yardımcılarından birinin durduğunu doğrulayamadı."
+      },
+      "connectorAsker": {
+        "anApp": "Bir uygulama",
+        "directMessage": "{{source}} özel mesajı",
+        "earlierMessages": "Dizideki önceki {{count}} mesaj",
+        "earlierMessages_one": "Dizide önceki {{count}} mesaj",
+        "earlierMessages_other": "Dizideki önceki {{count}} mesaj",
+        "groupMessage": "{{source}} grup mesajı",
+        "label": "{{place}} içindeki {{name}}",
+        "noAccess": "erişim yok",
+        "open": "{{source}} içinde aç",
+        "someone": "Birisi",
+        "via": "{{name}} · {{bot}} aracılığıyla",
+        "you": "Siz"
+      },
+      "automationSaved": {
+        "resultsInRuns": "her çalıştırmada sonuçlar",
+        "paused": "duraklatıldı",
+        "webhookHint": "Hizmetinizi bu URL'ye yönlendirin",
+        "gettingUrl": "URL alınıyor…",
+        "editDraft": "“{{name}}” otomasyonunu şu şekilde değiştir: ",
+        "resultsInEachRun": "Her çalıştırmada",
+        "resultsChat": "Sohbet",
+        "noRuns": "Henüz çalıştırma yok",
+        "recentRuns": "Son çalıştırmalar",
+        "when": "Ne zaman",
+        "results": "Sonuçlar",
+        "agent": "Ajan",
+        "runNow": "Şimdi çalıştır",
+        "loading": "Yükleniyor",
+        "deleted": "Bu otomasyon silindi",
+        "loadFailed": "Bu otomasyon okunamadı",
+        "openFullPage": "Sayfayı aç",
+        "onAgent": "{{name}} üzerinde"
+      },
+      "botContext": {
+        "soul": "Botun güncellenen kişilik tanımı uygulandı",
+        "memory": "Bellek bu sohbetin dışında düzenlendi"
+      },
+      "botCreated": {
+        "unnamed": "Bot oluşturuldu",
+        "again": "{{name}} kurulumu yeniden başlattı"
+      },
+      "connectorOffer": {
+        "heading": "Bir hizmet bağla",
+        "connectService": "{{service}} hizmetine bağlan",
+        "connected": "Bağlandı",
+        "connectedIn": "Bağlı olduğu yerler: {{places}}",
+        "pausedStatus": "Duraklatıldı",
+        "addOrg": "Kuruluş ekle",
+        "addWorkspace": "Çalışma alanı ekle",
+        "githubAsYou": "Ayrıca gh oturumunuzu kullanarak GitHub’da sizin adınıza çalışabilir.",
+        "linearAsYou": "Ayrıca Orca’daki kendi Linear oturumunuzu kullanarak Linear’da sizin adınıza çalışabilir."
+      },
+      "toolAdded": {
+        "removed": "Kaldırıldı",
+        "remove": "Kaldır",
+        "added": "Eklendi"
+      },
+      "usageLimitActions": {
+        "handOff": "Ajana devret",
+        "switchAccount": "Hesap değiştir",
+        "addAccount": "Hesap ekle…",
+        "accountUnavailable": "Bu sohbet başka bir hesaba taşınamaz. Bunun yerine sohbeti başka bir ajana devredin.",
+        "copyTruncated": "Kopyalanan metin {{count}} karaktere sığacak şekilde kısaltıldı.",
+        "copyFailed": "Hata metni kopyalanamadı.",
+        "cancelAt": "{{time}} saatinde devam etme",
+        "wontContinue": "Otomatik olarak devam etmeyecek",
+        "autoContinueSettings": "Otomatik devam ayarları",
+        "hideDetails": "Ayrıntıları gizle",
+        "showDetails": "Ayrıntıları göster",
+        "copyError": "Hatayı kopyala",
+        "settingsMenu": "Otomatik devam ayarları…",
+        "more": "Diğer işlemler",
+        "statusUnknown": "Sınırın ne zaman sıfırlanacağı bilinmiyor.",
+        "statusCanContinueAtAuto": "{{time}} saatinde devam edebilirsiniz. Orca bu sohbeti {{autoTime}} saatinde sürdürecek.",
+        "statusCanContinueAtNoAuto": "{{time}} saatinde devam edebilirsiniz. Orca bu sohbeti otomatik olarak sürdürmeyecek.",
+        "statusCanContinueAt": "{{time}} saatinde devam edebilirsiniz.",
+        "srSummary": "{{sentence}} {{status}}",
+        "accountOutOfQuota": "{{account}} hesabının kotası doldu, {{time}} saatinde yenilenecek",
+        "statusAccountOutOfQuota": "{{account}} hesabının kotası doldu, {{time}} saatinde yenilenecek.",
+        "unnamedAccountOutOfQuota": "Bu hesabın kotası doldu, {{time}} saatinde yenilenecek",
+        "statusUnnamedAccountOutOfQuota": "Bu hesabın kotası doldu, {{time}} saatinde yenilenecek.",
+        "statusHasUsage": "{{agent}} için yeniden kullanım hakkı var.",
+        "statusCanContinueNow": "{{agent}} şimdi devam edebilir.",
+        "titleCanContinueNow": "{{agent}} şimdi devam edebilir",
+        "turnOnAutoContinue": "Sınır sıfırlandığında otomatik olarak devam et",
+        "titleLimitHit": "{{agent}} kullanım sınırına ulaştı",
+        "titleIsBack": "{{agent}} yeniden kullanılabilir",
+        "backAt": "Yeniden kullanılabilir: {{time}}",
+        "backOn": "Yeniden kullanılabilir: {{time}}",
+        "autoAt": "Otomatik devam: {{time}}",
+        "autoOn": "Otomatik: {{time}}",
+        "handOffPreparing": "Devir hazırlanıyor…",
+        "dontAutoContinue": "Otomatik devamı iptal et",
+        "accountOutOfQuotaAuto": "{{account}} hesabının kotası tükenmiş; {{time}} zamanına kadar kullanılamıyor · Otomatik devam: {{autoTime}}",
+        "unnamedAccountOutOfQuotaAuto": "Bu hesabın kotası tükenmiş; {{time}} zamanına kadar kullanılamıyor · Otomatik devam: {{autoTime}}",
+        "statusUnknownAuto": "Sıfırlama zamanı bilinmiyor. Orca bu sohbete {{time}} itibarıyla devam edecek.",
+        "statusHasUsageAutoScheduled": "{{agent}} için yeniden kullanım hakkı var. Otomatik devam etme planlandı. İptal etmek için “Diğer işlemler” menüsünü açın.",
+        "statusCanContinueNowAutoScheduled": "{{agent}} şimdi devam edebilir. Otomatik devam etme planlandı. İptal etmek için “Diğer işlemler” menüsünü açın.",
+        "statusAccountOutOfQuotaAuto": "{{account}} hesabının kotası tükenmiş; {{time}} zamanına kadar kullanılamıyor. Orca bu sohbete otomatik devam edecek: {{autoTime}}.",
+        "statusUnnamedAccountOutOfQuotaAuto": "Bu hesabın kotası tükenmiş; {{time}} zamanına kadar kullanılamıyor. Orca bu sohbete otomatik devam edecek: {{autoTime}}.",
+        "continueAutomatically": "Otomatik devam et",
+        "switchingAutomatically": "Hesaplar otomatik olarak değiştiriliyor",
+        "continuesAt": "{{time}} itibarıyla devam eder",
+        "switchAccountsAutomatically": "Hesapları otomatik olarak değiştir",
+        "resumeOnReset": "Kullanım sıfırlandığında devam et",
+        "resumeOnResetAt": "Kullanım sıfırlandığında devam et ({{time}})"
+      },
+      "usageLimitAutoContinue": {
+        "cancelFailed": "Otomatik devam iptal edilemedi. Tekrar deneyin.",
+        "scheduled": "Orca bu sohbeti {{time}} saatinde sürdürecek.",
+        "resumeFailed": "Otomatik devam yeniden etkinleştirilemedi. Yeniden deneyin."
+      },
+      "botRequest": {
+        "notSentTo": "Gönderilmeyen:",
+        "asked": "Soru yöneltilen:",
+        "handedTo": "Devredilen:",
+        "paused": "{{bot}} duraklatıldı.",
+        "botsOff": "Botlar kapalı.",
+        "couldNotTake": "{{bot}} işi üstlenemedi."
+      },
       "textAttachmentPreview": {
         "copiedContents": "İçerik kopyalandı",
         "copyContents": "İçeriği kopyala",
@@ -23705,6 +23783,7 @@
         "connectionChanged": "Bağlantı değişti. Bu eki kapatıp yeniden açın.",
         "readFailed": "Bu ek ana bilgisayarında okunamıyor. Yeniden bağlanıp tekrar deneyin. Dosya silinmiş veya değiştirilmiş olabilir."
       },
+      "settings": "Sohbet ayarları",
       "composerWorkspace": {
         "copyFailed": "Kopyalanamadı",
         "copyIdentity": "{{value0}} kopyala",
@@ -23713,7 +23792,7 @@
         "turnWorking": "Bu sohbet turunun bitmesini bekleyin.",
         "worktree": "Worktree"
       },
-      "explicitChatWindows": "Bu ajanın sohbeti henüz Windows'ta kullanılamıyor. Bunun yerine bir terminalde açın.",
+      "creationChatNotOpened": "Worktree'niz hazır ancak sohbet açılamadı. Sohbeti mesajınızla birlikte açmak için yeniden deneyin.",
       "fork": {
         "action": "Bu yanıttan çatalla",
         "hostUnsupported": "Bu ana makinede eski bir Orca sürümü çalışıyor. Ana makinedeki Orca’yı güncelleyip tekrar deneyin.",
@@ -23813,6 +23892,79 @@
           "alreadyRedeemed": "Bu sıfırlama kredisi zaten kullanıldı."
         }
       },
+      "mcpApp": {
+        "closed": "{{server}} uygulaması kapatıldı",
+        "loading": "{{server}} uygulaması yükleniyor",
+        "retry": "Yeniden dene",
+        "show": "Uygulamayı göster",
+        "stopped": "{{server}} uygulaması durduruldu",
+        "title": "{{server}} uygulaması",
+        "unavailable": "{{server}} uygulaması kullanılamıyor"
+      },
+      "mcp": {
+        "status": {
+          "notStarted": "Başlatılmadı",
+          "connected": "Bağlı",
+          "disabled": "Devre dışı",
+          "failed": "Başarısız",
+          "failedReason": "Başarısız: {{error}}",
+          "needsAuth": "Oturum açılmalı",
+          "needsAuthAfterSend": "Oturum açılmalı. Burada oturum açmak için bir mesaj gönderin.",
+          "pending": "Bağlanıyor…",
+          "tools_one": "{{count}} araç",
+          "tools_other": "{{count}} araç",
+          "orcaRemoved": "Kaldırıldı: sonraki mesajda yeniden başlar",
+          "orcaChanged": "Değiştirildi: sonraki mesajda yeniden başlar"
+        },
+        "signIn": {
+          "external": "Açılan sayfada tamamlayın",
+          "waiting": "Oturum açılması bekleniyor…",
+          "waitingBrowser": "Tarayıcınız bekleniyor…",
+          "action": "Oturum aç",
+          "remote": "Oturum açtıktan sonra tarayıcı yüklenmeyen bir sayfaya yönlenir. Bu sayfanın adresini kopyalayıp buraya yapıştırın.",
+          "done": "Bitti",
+          "finish": "Tamamla",
+          "openAgain": "Yeniden aç",
+          "addressLabel": "Oturum açma sayfasının adresi",
+          "unfinished": "Oturum açma henüz tamamlanmadı. Açılan sayfada tamamlayıp “Bitti” düğmesine basın.",
+          "pastePlaceholder": "http://localhost:…"
+        },
+        "manage": "MCP sunucularını yönet",
+        "title": "MCP sunucuları",
+        "close": "Kapat",
+        "loading": "Yükleniyor…",
+        "notRunning": "Sonraki mesajınızı gönderdiğinizde bağlanır",
+        "readFailed": "Yüklenemedi",
+        "retry": "Yeniden dene",
+        "empty": "Bu sohbet için ayarlanmış sunucu yok",
+        "unreported": "{{agent}} bağlantı durumunu bildirmiyor",
+        "cancel": "İptal",
+        "reconnect": "Yeniden bağlan",
+        "toggle": "{{name}} kullan",
+        "actionFailed": "İşlem gerçekleştirilemedi. Yeniden deneyin.",
+        "summary": {
+          "connected": "Bağlı: {{count}}",
+          "needsAuth_one": "{{count}} sunucuda oturum açılmalı",
+          "needsAuth_other": "{{count}} sunucuda oturum açılmalı",
+          "failed": "Başarısız: {{count}}",
+          "signingIn": "{{name}} için oturum açılıyor"
+        },
+        "source": {
+          "project": "Proje",
+          "local": "Yerel",
+          "user": "Kullanıcı",
+          "plugin": "Eklenti",
+          "session": "Oturum"
+        },
+        "stillFailing": "Yeniden bağlandıktan sonra hâlâ başarısız.",
+        "checking": "Kontrol ediliyor…",
+        "notAvailable": "Bu sohbette kullanılamıyor"
+      },
+      "cardKindHidden": {
+        "description": "Bunu istediğiniz zaman şuradan değiştirebilirsiniz:",
+        "settingsLink": "Ayarlar > Chat UI > Tur etkinliği",
+        "failed": "Kaydedilemedi. Ayarlar > Chat UI > Tur etkinliği bölümünden kapatabilirsiniz."
+      },
       "ciResultLine": {
         "failingLead": "CI başarısız:",
         "greenLead": "CI başarılı:",
@@ -23820,6 +23972,16 @@
         "hide": "CI sonuç satırlarını gösterme",
         "hidden": "Orca artık CI sonuç satırlarını göstermeyecek"
       },
+      "openedPullRequests": {
+        "one": "Pull request oluşturuldu: {{name}}",
+        "hide": "Oluşturulan pull request’leri gösterme",
+        "hidden": "Orca artık oluşturulan pull request’leri göstermeyecek",
+        "many_one": "{{count}} pull request oluşturuldu",
+        "many_other": "{{count}} pull request oluşturuldu"
+      },
+      "explicitChatWindows": "Bu ajanın sohbeti henüz Windows'ta kullanılamıyor. Bunun yerine bir terminalde açın.",
+      "splitRight": "Sağa Böl",
+      "splitDown": "Aşağı Böl",
       "sideChat": {
         "description": "Bu sohbetin yanındaki bir çatalda yan soru sor",
         "argumentHint": "<question>",
@@ -23858,6 +24020,10 @@
         "turnedOff_one": "Bellek toparlama kapatıldı: son {{count}} toparlama başarısız oldu. {{error}}",
         "turnedOff_other": "Bellek toparlama kapatıldı: son {{count}} toparlama başarısız oldu. {{error}}"
       },
+      "lookAround": {
+        "turnedOff_one": "Etrafı inceleme kapatıldı: son {{count}} inceleme tamamlanamadı. Ayarlar bölümünden yeniden açın.",
+        "turnedOff_other": "Etrafı inceleme kapatıldı: son {{count}} inceleme tamamlanamadı. Ayarlar bölümünden yeniden açın."
+      },
       "tookOver": "{{workspace}} çalışma alanını devraldı",
       "memoryUpdated": {
         "added": "Eklendi",
@@ -23866,20 +24032,6 @@
         "indexChanged": "MEMORY.md değişti",
         "openMemory": "Belleği aç"
       },
-      "cardKindHidden": {
-        "description": "Bunu istediğiniz zaman şuradan değiştirebilirsiniz:",
-        "settingsLink": "Ayarlar > Chat UI > Tur etkinliği",
-        "failed": "Kaydedilemedi. Ayarlar > Chat UI > Tur etkinliği bölümünden kapatabilirsiniz."
-      },
-      "openedPullRequests": {
-        "one": "Pull request oluşturuldu: {{name}}",
-        "hide": "Oluşturulan pull request’leri gösterme",
-        "hidden": "Orca artık oluşturulan pull request’leri göstermeyecek",
-        "many_one": "{{count}} pull request oluşturuldu",
-        "many_other": "{{count}} pull request oluşturuldu"
-      },
-      "splitRight": "Sağa Böl",
-      "splitDown": "Aşağı Böl",
       "automationRun": {
         "waitOver": "Bekleme sona erdi",
         "scheduled": "Zamanlanmış",
@@ -24122,6 +24274,9 @@
         "waitingForYou": "Sizi bekliyor",
         "waitingOn": "{{computer}} üzerinde onay bekleniyor"
       },
+      "dock": {
+        "label": "Mesaj kutusu ve istemler"
+      },
       "googleOffer": {
         "useAccount": "Google için {{email}} hesabını kullanın.",
         "reconnect": "{{email}} hesabını yeniden bağla",
@@ -24221,148 +24376,6 @@
         "sampleNote": "Gerçek bir çalıştırma başlatır",
         "send": "Gönder"
       },
-      "dock": {
-        "label": "Mesaj kutusu ve istemler"
-      },
-      "automationSaved": {
-        "resultsInRuns": "her çalıştırmada sonuçlar",
-        "paused": "duraklatıldı",
-        "webhookHint": "Hizmetinizi bu URL'ye yönlendirin",
-        "gettingUrl": "URL alınıyor…",
-        "editDraft": "“{{name}}” otomasyonunu şu şekilde değiştir: ",
-        "resultsInEachRun": "Her çalıştırmada",
-        "resultsChat": "Sohbet",
-        "noRuns": "Henüz çalıştırma yok",
-        "recentRuns": "Son çalıştırmalar",
-        "when": "Ne zaman",
-        "results": "Sonuçlar",
-        "agent": "Ajan",
-        "runNow": "Şimdi çalıştır",
-        "loading": "Yükleniyor",
-        "deleted": "Bu otomasyon silindi",
-        "loadFailed": "Bu otomasyon okunamadı",
-        "openFullPage": "Sayfayı aç",
-        "onAgent": "{{name}} üzerinde"
-      },
-      "usageLimitActions": {
-        "handOff": "Ajana devret",
-        "switchAccount": "Hesap değiştir",
-        "addAccount": "Hesap ekle…",
-        "accountUnavailable": "Bu sohbet başka bir hesaba taşınamaz. Bunun yerine sohbeti başka bir ajana devredin.",
-        "copyTruncated": "Kopyalanan metin {{count}} karaktere sığacak şekilde kısaltıldı.",
-        "copyFailed": "Hata metni kopyalanamadı.",
-        "cancelAt": "{{time}} saatinde devam etme",
-        "wontContinue": "Otomatik olarak devam etmeyecek",
-        "autoContinueSettings": "Otomatik devam ayarları",
-        "hideDetails": "Ayrıntıları gizle",
-        "showDetails": "Ayrıntıları göster",
-        "copyError": "Hatayı kopyala",
-        "settingsMenu": "Otomatik devam ayarları…",
-        "more": "Diğer işlemler",
-        "statusUnknown": "Sınırın ne zaman sıfırlanacağı bilinmiyor.",
-        "statusCanContinueAtAuto": "{{time}} saatinde devam edebilirsiniz. Orca bu sohbeti {{autoTime}} saatinde sürdürecek.",
-        "statusCanContinueAtNoAuto": "{{time}} saatinde devam edebilirsiniz. Orca bu sohbeti otomatik olarak sürdürmeyecek.",
-        "statusCanContinueAt": "{{time}} saatinde devam edebilirsiniz.",
-        "srSummary": "{{sentence}} {{status}}",
-        "accountOutOfQuota": "{{account}} hesabının kotası doldu, {{time}} saatinde yenilenecek",
-        "statusAccountOutOfQuota": "{{account}} hesabının kotası doldu, {{time}} saatinde yenilenecek.",
-        "unnamedAccountOutOfQuota": "Bu hesabın kotası doldu, {{time}} saatinde yenilenecek",
-        "statusUnnamedAccountOutOfQuota": "Bu hesabın kotası doldu, {{time}} saatinde yenilenecek.",
-        "statusHasUsage": "{{agent}} için yeniden kullanım hakkı var.",
-        "statusCanContinueNow": "{{agent}} şimdi devam edebilir.",
-        "titleCanContinueNow": "{{agent}} şimdi devam edebilir",
-        "turnOnAutoContinue": "Sınır sıfırlandığında otomatik olarak devam et",
-        "titleLimitHit": "{{agent}} kullanım sınırına ulaştı",
-        "titleIsBack": "{{agent}} yeniden kullanılabilir",
-        "backAt": "Yeniden kullanılabilir: {{time}}",
-        "backOn": "Yeniden kullanılabilir: {{time}}",
-        "autoAt": "Otomatik devam: {{time}}",
-        "autoOn": "Otomatik: {{time}}",
-        "handOffPreparing": "Devir hazırlanıyor…",
-        "dontAutoContinue": "Otomatik devamı iptal et",
-        "accountOutOfQuotaAuto": "{{account}} hesabının kotası tükenmiş; {{time}} zamanına kadar kullanılamıyor · Otomatik devam: {{autoTime}}",
-        "unnamedAccountOutOfQuotaAuto": "Bu hesabın kotası tükenmiş; {{time}} zamanına kadar kullanılamıyor · Otomatik devam: {{autoTime}}",
-        "statusUnknownAuto": "Sıfırlama zamanı bilinmiyor. Orca bu sohbete {{time}} itibarıyla devam edecek.",
-        "statusHasUsageAutoScheduled": "{{agent}} için yeniden kullanım hakkı var. Otomatik devam etme planlandı. İptal etmek için “Diğer işlemler” menüsünü açın.",
-        "statusCanContinueNowAutoScheduled": "{{agent}} şimdi devam edebilir. Otomatik devam etme planlandı. İptal etmek için “Diğer işlemler” menüsünü açın.",
-        "statusAccountOutOfQuotaAuto": "{{account}} hesabının kotası tükenmiş; {{time}} zamanına kadar kullanılamıyor. Orca bu sohbete otomatik devam edecek: {{autoTime}}.",
-        "statusUnnamedAccountOutOfQuotaAuto": "Bu hesabın kotası tükenmiş; {{time}} zamanına kadar kullanılamıyor. Orca bu sohbete otomatik devam edecek: {{autoTime}}.",
-        "continueAutomatically": "Otomatik devam et",
-        "switchingAutomatically": "Hesaplar otomatik olarak değiştiriliyor",
-        "continuesAt": "{{time}} itibarıyla devam eder",
-        "switchAccountsAutomatically": "Hesapları otomatik olarak değiştir",
-        "resumeOnReset": "Kullanım sıfırlandığında devam et",
-        "resumeOnResetAt": "Kullanım sıfırlandığında devam et ({{time}})"
-      },
-      "mcp": {
-        "status": {
-          "notStarted": "Başlatılmadı",
-          "connected": "Bağlı",
-          "disabled": "Devre dışı",
-          "failed": "Başarısız",
-          "failedReason": "Başarısız: {{error}}",
-          "needsAuth": "Oturum açılmalı",
-          "needsAuthAfterSend": "Oturum açılmalı. Burada oturum açmak için bir mesaj gönderin.",
-          "pending": "Bağlanıyor…",
-          "tools_one": "{{count}} araç",
-          "tools_other": "{{count}} araç",
-          "orcaRemoved": "Kaldırıldı: sonraki mesajda yeniden başlar",
-          "orcaChanged": "Değiştirildi: sonraki mesajda yeniden başlar"
-        },
-        "signIn": {
-          "external": "Açılan sayfada tamamlayın",
-          "waiting": "Oturum açılması bekleniyor…",
-          "waitingBrowser": "Tarayıcınız bekleniyor…",
-          "action": "Oturum aç",
-          "remote": "Oturum açtıktan sonra tarayıcı yüklenmeyen bir sayfaya yönlenir. Bu sayfanın adresini kopyalayıp buraya yapıştırın.",
-          "done": "Bitti",
-          "finish": "Tamamla",
-          "openAgain": "Yeniden aç",
-          "addressLabel": "Oturum açma sayfasının adresi",
-          "unfinished": "Oturum açma henüz tamamlanmadı. Açılan sayfada tamamlayıp “Bitti” düğmesine basın.",
-          "pastePlaceholder": "http://localhost:…"
-        },
-        "manage": "MCP sunucularını yönet",
-        "title": "MCP sunucuları",
-        "close": "Kapat",
-        "loading": "Yükleniyor…",
-        "notRunning": "Sonraki mesajınızı gönderdiğinizde bağlanır",
-        "readFailed": "Yüklenemedi",
-        "retry": "Yeniden dene",
-        "empty": "Bu sohbet için ayarlanmış sunucu yok",
-        "unreported": "{{agent}} bağlantı durumunu bildirmiyor",
-        "cancel": "İptal",
-        "reconnect": "Yeniden bağlan",
-        "toggle": "{{name}} kullan",
-        "actionFailed": "İşlem gerçekleştirilemedi. Yeniden deneyin.",
-        "summary": {
-          "connected": "Bağlı: {{count}}",
-          "needsAuth_one": "{{count}} sunucuda oturum açılmalı",
-          "needsAuth_other": "{{count}} sunucuda oturum açılmalı",
-          "failed": "Başarısız: {{count}}",
-          "signingIn": "{{name}} için oturum açılıyor"
-        },
-        "source": {
-          "project": "Proje",
-          "local": "Yerel",
-          "user": "Kullanıcı",
-          "plugin": "Eklenti",
-          "session": "Oturum"
-        },
-        "stillFailing": "Yeniden bağlandıktan sonra hâlâ başarısız.",
-        "checking": "Kontrol ediliyor…",
-        "notAvailable": "Bu sohbette kullanılamıyor"
-      },
-      "loadEarlierFailed": "Önceki mesajlar yüklenemedi.",
-      "loadEarlierRetry": "Yeniden dene",
-      "htmlViewPreviewWaiting": "Bu kod bloğu tamamlandığında önizleme açılabilir.",
-      "editDeliveryNotice": "Düzenle",
-      "explicitChatWslAddHost": "Windows üzerinden açılan WSL klasörlerinde sohbet kullanılamaz. Burada sohbet etmek için dağıtımı WSL ana bilgisayarı olarak ekleyin (Proje ekle → Uzak ana bilgisayar ekle → WSL dağıtımı ekle) veya ajanı terminalde açın.",
-      "explicitChatWslMoveToHost": "Windows üzerinden açılan WSL klasörlerinde sohbet kullanılamaz. Sohbet etmek için projeyi bir WSL ana bilgisayarında çalıştırın veya ajanı terminalde açın.",
-      "explicitChatWslRunAsHost": "{{distro}} dağıtımını ana bilgisayar olarak çalıştır",
-      "signIn": {
-        "title": "Sohbete başlamak için {{agent}} oturumunuzu açın"
-      },
       "reply": {
         "action": "Yanıtla",
         "showOriginal": "Asıl mesajı göster",
@@ -24376,6 +24389,45 @@
         "cancelled": "Yanıt iptal edildi",
         "replyingToYouLabel": "Kendi mesajınıza yanıt veriliyor",
         "replyingToYouName": "<name>Kendi mesajınıza</name> yanıt veriliyor"
+      },
+      "harnessSwitch": {
+        "pendingNextTurn": "Sonraki mesajınızda {{agent}} ajanına geçilecek",
+        "queuedMessageSwitchesTo": "Sıradaki mesajla {{agent}} ajanına geçilir",
+        "thisServer": "bu sunucu",
+        "updateHostToSwitchAgents": "Geçiş yapmak için {{host}} üzerinde daha yeni bir sürüm gerekiyor",
+        "hostOff": "{{host}} üzerinde henüz ajan değiştirilemiyor",
+        "serverOff": "Bu sunucuda henüz ajan değiştirilemiyor",
+        "hostUnreachable": "{{host}} ile bağlantı kurulamadığı için şu anda ajan değiştirilemiyor"
+      },
+      "sharedHeld": {
+        "waiting": "{{owner}} kullanıcısının bilgisayarı bekleniyor",
+        "notSent": "Gönderilmedi",
+        "sendAgain": "Yeniden gönder",
+        "notHeld": "Yeniden gönderilemedi"
+      },
+      "attachment": {
+        "preview": "Eki önizle"
+      },
+      "needsYou": {
+        "tag": "Sizden işlem bekliyor",
+        "open": "Aç"
+      },
+      "botFold": {
+        "count": "{{count}} güncelleme",
+        "memoryUpdated": "Bellek güncellendi",
+        "toolAdded": "Araç eklendi",
+        "importDone": "İçe aktarma tamamlandı",
+        "ran": "Çalıştırıldı",
+        "automationCreated": "Otomasyon oluşturuldu",
+        "automationUpdated": "Otomasyon güncellendi",
+        "waitOver": "Bekleme sona erdi"
+      },
+      "attachmentPreview": {
+        "tooLarge": "Bu dosya önizleme için çok büyük.",
+        "loadFailed": "Bu ek yüklenemedi.",
+        "noPreview": "Bu dosya türü burada önizlenemiyor. Başka bir uygulamada açmak için kaydedin.",
+        "loadingProgress": "{{loaded}} / {{total}}",
+        "loading": "Ek yükleniyor…"
       },
       "notes": {
         "add": "Ekle",
@@ -24465,49 +24517,6 @@
         "removed": "{{count}} kaldırıldı",
         "showNotes": "Notları göster ({{count}})",
         "zoomToggleLabel": "{{current}} — {{action}}"
-      },
-      "harnessSwitch": {
-        "pendingNextTurn": "Sonraki mesajınızda {{agent}} ajanına geçilecek",
-        "queuedMessageSwitchesTo": "Sıradaki mesajla {{agent}} ajanına geçilir",
-        "thisServer": "bu sunucu",
-        "updateHostToSwitchAgents": "Geçiş yapmak için {{host}} üzerinde daha yeni bir sürüm gerekiyor",
-        "hostOff": "{{host}} üzerinde henüz ajan değiştirilemiyor",
-        "serverOff": "Bu sunucuda henüz ajan değiştirilemiyor",
-        "hostUnreachable": "{{host}} ile bağlantı kurulamadığı için şu anda ajan değiştirilemiyor"
-      },
-      "attachment": {
-        "preview": "Eki önizle"
-      },
-      "lookAround": {
-        "turnedOff_one": "Etrafı inceleme kapatıldı: son {{count}} inceleme tamamlanamadı. Ayarlar bölümünden yeniden açın.",
-        "turnedOff_other": "Etrafı inceleme kapatıldı: son {{count}} inceleme tamamlanamadı. Ayarlar bölümünden yeniden açın."
-      },
-      "sharedHeld": {
-        "waiting": "{{owner}} kullanıcısının bilgisayarı bekleniyor",
-        "notSent": "Gönderilmedi",
-        "sendAgain": "Yeniden gönder",
-        "notHeld": "Yeniden gönderilemedi"
-      },
-      "needsYou": {
-        "tag": "Sizden işlem bekliyor",
-        "open": "Aç"
-      },
-      "botFold": {
-        "count": "{{count}} güncelleme",
-        "memoryUpdated": "Bellek güncellendi",
-        "toolAdded": "Araç eklendi",
-        "importDone": "İçe aktarma tamamlandı",
-        "ran": "Çalıştırıldı",
-        "automationCreated": "Otomasyon oluşturuldu",
-        "automationUpdated": "Otomasyon güncellendi",
-        "waitOver": "Bekleme sona erdi"
-      },
-      "attachmentPreview": {
-        "tooLarge": "Bu dosya önizleme için çok büyük.",
-        "loadFailed": "Bu ek yüklenemedi.",
-        "noPreview": "Bu dosya türü burada önizlenemiyor. Başka bir uygulamada açmak için kaydedin.",
-        "loadingProgress": "{{loaded}} / {{total}}",
-        "loading": "Ek yükleniyor…"
       },
       "media": {
         "remoteImageCopied": "URL kopyalandı",
