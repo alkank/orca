@@ -834,7 +834,6 @@
     "toolRun": {
       "list": "{{value0}} ve {{value1}}",
       "liveBrowserOnce": "Tarayıcıyı kullanıyor",
-      "liveBrowserTimes_one": "Tarayıcı {{count}} kez kullanılıyor",
       "liveBrowserTimes_other": "Tarayıcı {{count}} kez kullanılıyor",
       "liveFileChange_one": "{{count}} dosya düzenleniyor",
       "liveFileChange_other": "{{count}} dosya düzenleniyor",
@@ -851,7 +850,6 @@
       "liveSubAgentActivity_one": "{{count}} ajan çalıştırılıyor",
       "liveSubAgentActivity_other": "{{count}} ajan çalıştırılıyor",
       "liveTodoListOnce": "Plan güncelleniyor",
-      "liveTodoListTimes_one": "Plan {{count}} kez güncelleniyor",
       "liveTodoListTimes_other": "Plan {{count}} kez güncelleniyor",
       "liveUnknown_one": "{{count}} komut çalıştırılıyor",
       "liveUnknown_other": "{{count}} komut çalıştırılıyor",
@@ -860,7 +858,6 @@
       "pair": "{{value0}} ve {{value1}}",
       "separator": ", ",
       "settledBrowserOnce": "Tarayıcıyı kullandı",
-      "settledBrowserTimes_one": "Tarayıcı {{count}} kez kullanıldı",
       "settledBrowserTimes_other": "Tarayıcı {{count}} kez kullanıldı",
       "settledFileChange_one": "{{count}} dosya düzenlendi",
       "settledFileChange_other": "{{count}} dosya düzenlendi",
@@ -877,7 +874,6 @@
       "settledSubAgentActivity_one": "{{count}} ajan çalıştırıldı",
       "settledSubAgentActivity_other": "{{count}} ajan çalıştırıldı",
       "settledTodoListOnce": "Plan güncellendi",
-      "settledTodoListTimes_one": "Plan {{count}} kez güncellendi",
       "settledTodoListTimes_other": "Plan {{count}} kez güncellendi",
       "settledUnknown_one": "{{count}} komut çalıştırıldı",
       "settledUnknown_other": "{{count}} komut çalıştırıldı",
@@ -9586,7 +9582,17 @@
       "pairComputer": "Ajanlarını burada görmek için bir bilgisayar eşleştirin.",
       "noComputerTitle": "Bağlı bilgisayar yok",
       "noComputerBody": "Bir bilgisayar bağlandığında ajanları burada görünür.",
-      "loading": "Ajanlar yükleniyor…"
+      "loading": "Ajanlar yükleniyor…",
+      "showMore": "{{shown}} tane daha göster",
+      "remaining": "{{left}} kaldı",
+      "showMoreWorkspaces_one": "{{count}} çalışma alanı daha göster",
+      "showMoreWorkspaces_other": "{{count}} çalışma alanı daha göster",
+      "showMoreProjects_one": "{{count}} proje daha göster",
+      "showMoreProjects_other": "{{count}} proje daha göster",
+      "showMoreAgents_one": "{{count}} ajan daha göster",
+      "showMoreAgents_other": "{{count}} ajan daha göster",
+      "showMoreComputers_one": "{{count}} bilgisayar daha göster",
+      "showMoreComputers_other": "{{count}} bilgisayar daha göster"
     },
     "actions": {
       "offlineHint": "Ajanın çalıştığı bilgisayar çevrimdışı.",
@@ -9628,7 +9634,10 @@
       "seenAgo": "{{ago}} önce görüldü",
       "seenJustNow": "Az önce görüldü",
       "clear": "Temizle",
-      "results": "Sonuçlar"
+      "results": "Sonuçlar",
+      "idle": "Boşta",
+      "needYouCount_one": "{{count}} tanesi ilginizi bekliyor",
+      "needYouCount_other": "{{count}} tanesi ilginizi bekliyor"
     },
     "swipe": {
       "read": "Okundu",

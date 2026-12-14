@@ -27534,7 +27534,9 @@
       "openInSidebarCopy": "Hatırladığınızı yazın veya bir ajana sorun: “giriş zaman aşımını düzelttiğimiz oturumu bul.”",
       "open": "Aç",
       "enableOnAll": "Her yerde etkinleştir",
-      "computersConsent": "Her bilgisayar ajan sohbetleri için kendi arama indeksini tutar. Kimliği doğrulanmış, eşleştirilmiş istemciler arama sonuçlarını alabilir."
+      "computersConsent": "Her bilgisayar ajan sohbetleri için kendi arama indeksini tutar. Kimliği doğrulanmış, eşleştirilmiş istemciler arama sonuçlarını alabilir.",
+      "wslHostNotRunning": "Çalışmıyor. Oturum aramasını değiştirmek için başlatın.",
+      "wslHostUnavailable": "Şu anda kullanılamıyor."
     },
     "dialog": {
       "select": "Seç",
@@ -32119,7 +32121,8 @@
       "titleFrom": "{{source}} uygulamasından içe aktar",
       "import": "İçe aktar",
       "importing": "İçe aktarılıyor…",
-      "fromExport": "Dışa aktarımdan"
+      "fromExport": "Dışa aktarımdan",
+      "copyFailed": "Mesaj kopyalanamadı."
     },
     "section": {
       "scrollLeft": "Sola kaydır · {{amount}} gizli",
