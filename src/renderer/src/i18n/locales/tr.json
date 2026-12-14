@@ -25260,7 +25260,8 @@
         "BrowserTab": {
           "closeOthers": "Diğerlerini Kapat",
           "muteTab": "Sekmeyi sessize al",
-          "unmuteTab": "Sekmenin sesini aç"
+          "unmuteTab": "Sekmenin sesini aç",
+          "moveToSplit": "Bölünmüş görünüme taşı"
         },
         "EditorFileTabContextMenu": {
           "closeOthers": "Diğerlerini Kapat"
@@ -29737,7 +29738,13 @@
       "autoMovedNoticeDetail": "Artık ana makineden açılırlar. Kenar çubuğu bunları WSL ana makinelerine taşınanlar altında listeler.",
       "autoMovedNoticeOk": "Tamam",
       "autoStoppedNotice": "Orca, {{distro}} projelerinizi kendiliğinden taşımayı durdurdu.",
-      "autoStoppedNoticeDetail": "Ayarlar'da {{distro}} ana makinesini kontrol edin, ardından Yeniden kontrol et seçeneğini seçin."
+      "autoStoppedNoticeDetail": "Ayarlar'da {{distro}} ana makinesini kontrol edin, ardından Yeniden kontrol et seçeneğini seçin.",
+      "autoLeftBehindNotice": "{{distro}} projelerinin bir kısmı bu bilgisayarda kalıyor.",
+      "autoMovedNoticeSkipped_one": "{{count}} proje, klasörü WSL ana bilgisayarında zaten bir proje olduğu için bu bilgisayarda kaldı. İhtiyacınız olmayan kopyayı kaldırın. Bu bilgisayardaki kopyayı tutmak için önce {{distro}} ana bilgisayarındaki projeyi kaldırın, sonra Ayarlar'dan o ana bilgisayardaki Projeleri taşı'yı seçin.",
+      "autoMovedNoticeSkipped_other": "{{count}} proje, klasörleri WSL ana bilgisayarında zaten proje olduğu için bu bilgisayarda kaldı. İhtiyacınız olmayan kopyaları kaldırın. Bu bilgisayardaki kopyaları tutmak için önce {{distro}} ana bilgisayarındaki projeleri kaldırın, sonra Ayarlar'dan o ana bilgisayardaki Projeleri taşı'yı seçin.",
+      "autoMovedNoticeSkippedNamed_one": "{{count}} proje, klasörü WSL ana bilgisayarında zaten bir proje olduğu için bu bilgisayarda kaldı: {{names}}. İhtiyacınız olmayan kopyayı kaldırın. Bu bilgisayardaki kopyayı tutmak için önce {{distro}} ana bilgisayarındaki projeyi kaldırın, sonra Ayarlar'dan o ana bilgisayardaki Projeleri taşı'yı seçin.",
+      "autoMovedNoticeSkippedNamed_other": "{{count}} proje, klasörleri WSL ana bilgisayarında zaten proje olduğu için bu bilgisayarda kaldı: {{names}}. İhtiyacınız olmayan kopyaları kaldırın. Bu bilgisayardaki kopyaları tutmak için önce {{distro}} ana bilgisayarındaki projeleri kaldırın, sonra Ayarlar'dan o ana bilgisayardaki Projeleri taşı'yı seçin.",
+      "autoMovedNoticeSkippedNamesMore": "{{names}} ve {{others}} proje daha"
     },
     "bridgePrompt": {
       "label": "Projeleri {{distro}} ana bilgisayarına taşı",
@@ -34792,7 +34799,28 @@
     "modelSectionRequires": "{{product}} {{version}}+ gerekir",
     "modelSectionSwitchTarget": "{{target}} hedefine geç",
     "modelSectionChannelLag": "{{product}} {{version}}+ gerekir (kanal v{{latest}})",
-    "retry": "Yeniden dene"
+    "retry": "Yeniden dene",
+    "allUpToDate": "Tüm CLI'lar güncel",
+    "dismiss": "Kapat",
+    "dismissShortcut": "Kapat (Esc)",
+    "hideCommand": "Komutu gizle",
+    "hideInstructions": "Talimatları gizle",
+    "machinesCount_one": "{{count}} makine",
+    "machinesCount_other": "{{count}} makine",
+    "popoverTitle": "CLI güncellemeleri",
+    "retryFailedCount_one": "Başarısız olanları yeniden dene ({{count}})",
+    "retryFailedCount_other": "Başarısız olanları yeniden dene ({{count}})",
+    "runInTerminal": "Terminalde çalıştır",
+    "runInTerminalWithVersion": "Terminalde çalıştır ({{versions}})",
+    "showCommand": "Komutu göster",
+    "showErrorDetails": "Hata ayrıntılarını göster",
+    "showInstructions": "Talimatları göster",
+    "updateAllCount_one": "Tümünü güncelle ({{count}})",
+    "updateAllCount_other": "Tümünü güncelle ({{count}})",
+    "updateFailedFallback": "Güncelleme başarısız oldu.",
+    "machinesCount": "{{count}} makine",
+    "retryFailedCount": "Başarısız olanları yeniden dene ({{count}})",
+    "updateAllCount": "Tümünü güncelle ({{count}})"
   },
   "wslDriveProject": {
     "label": "Git",
