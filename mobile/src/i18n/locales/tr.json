@@ -7703,7 +7703,8 @@
       "action": "Yeni Ana sohbet",
       "hint": "sıfırdan başlar",
       "title": "Yeni bir Ana sohbet başlatılsın mı?",
-      "description": "{{name}} ruhunu ve belleğini korur ama bu konuşmayı korumaz."
+      "description": "{{name}} ruhunu ve belleğini korur ama bu konuşmayı korumaz.",
+      "sheetLabel": "Ana sohbet"
     },
     "sideChatsWith": "{{name}} ile yan sohbetler",
     "newAgentChat": "Yeni {{agent}} sohbeti",
@@ -8813,7 +8814,13 @@
       "title": "{{name}}, {{agent}} ajanına geçirilsin mi?",
       "action": "{{agent}} ajanına geç",
       "continueDescription": "{{name}} botunun Ana sohbeti {{agent}} üzerinde devam eder. {{agent}} ayrıca otomasyonlar, yeni Slack ileti dizileri, Etrafa göz at, Bellek bakımı ve yeni yan sohbetler için varsayılan olur.",
-      "staysSame": "Aynı kalır: bu konuşma, bellek, beceriler, araçlar ve öğeler. Diğer sohbetler ve Slack ileti dizileri kendi ajanlarını korur."
+      "staysSame": "Aynı kalır: bu konuşma, bellek, beceriler, araçlar ve öğeler. Diğer sohbetler ve Slack ileti dizileri kendi ajanlarını korur.",
+      "changesHeading": "Değişenler",
+      "homeChatContinuesOn": "Ana sohbet {{agent}} üzerinde devam eder",
+      "newChatsUse": "Yeni sohbetler ve otomasyonlar {{agent}} kullanır",
+      "staysSameHeading": "Aynı kalacaklar",
+      "keptItems": "Ana sohbet geçmişi, bellek, beceriler ve araçlar",
+      "otherChatsKeep": "Diğer sohbetler kendi ajanlarını kullanmaya devam eder"
     },
     "tools": {
       "add": "Araç ekle",
