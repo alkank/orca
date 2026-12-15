@@ -1584,12 +1584,12 @@
       "allowToolCallTitle": "Bu araç çağrısına izin verilsin mi?"
     },
     "harnessSwitch": {
-      "pendingNextTurn": "Bir sonraki mesajınızda {{agent}} ajanına geçilecek",
-      "queuedMessageSwitchesTo": "Kuyruğa alınan mesaj {{agent}} ajanına geçecek",
-      "currentAgent": "Geçerli",
-      "pillLabelWithModel": "Bir sonraki mesajınızda {{agent}} ajanına geçilecek, model: {{model}}",
-      "hostOutdated": "Geçiş için {{host}} üzerinde daha yeni bir sürüm gerekli",
-      "hostUnsupported": "{{host}} henüz ajan değiştiremiyor",
+      "pendingNextTurn": "Sonraki mesajınızda {{agent}} ajanına geçilecek",
+      "queuedMessageSwitchesTo": "Sıradaki mesajla {{agent}} ajanına geçilir",
+      "currentAgent": "Mevcut",
+      "pillLabelWithModel": "Bir sonraki mesajınızda {{agent}} ajanına geçilir, {{model}}",
+      "hostOutdated": "Geçiş yapmak için {{host}} üzerinde daha yeni bir sürüm gerekiyor",
+      "hostUnsupported": "{{host}} üzerinde henüz ajan değiştirilemiyor",
       "serverUnsupported": "Bu sunucuda henüz ajan değiştirilemiyor",
       "hostUnreachable": "{{host}} sunucusuna ulaşılamıyor",
       "loadFailed": "Ajanlar yüklenemedi"
@@ -8823,11 +8823,11 @@
     "agentSwitch": {
       "title": "{{name}}, {{agent}} ajanına geçirilsin mi?",
       "action": "{{agent}} ajanına geç",
-      "changesHeading": "Değişenler",
-      "homeChatContinuesOn": "Ana sohbet {{agent}} üzerinde devam eder",
-      "newChatsUse": "Yeni sohbetler ve otomasyonlar {{agent}} kullanır",
-      "staysSameHeading": "Aynı kalacaklar",
-      "keptItems": "Ana sohbet geçmişi, bellek, beceriler ve araçlar",
+      "changesHeading": "Değişiklikler",
+      "homeChatContinuesOn": "Ana sohbet {{agent}} üzerinde devam edecek",
+      "newChatsUse": "Yeni sohbetler ve otomasyonlar {{agent}} ajanını kullanacak",
+      "staysSameHeading": "Aynı kalacak",
+      "keptItems": "Ana sohbet geçmişi, belleği, becerileri ve araçları",
       "otherChatsKeep": "Diğer sohbetler kendi ajanlarını kullanmaya devam eder"
     },
     "tools": {

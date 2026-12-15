@@ -22694,8 +22694,8 @@
       },
       "runtimeAccess": {
         "rejectedHost": {
-          "message": "{{name}} artık bu bilgisayarı kabul etmiyor. Devam etmek için eşleştirmeyi yeniden yapın.",
-          "repaired": "{{name}} ile eşleştirme yeniden yapıldı."
+          "message": "{{name}} artık bu bilgisayarı kabul etmiyor. Devam etmek için yeniden eşleştirin.",
+          "repaired": "{{name}} ile yeniden eşleştirildi."
         }
       }
     },
@@ -26272,7 +26272,7 @@
         "updateHostToChange": "Bu ayarı orada değiştirmek için {{host}} üzerindeki Orca'yı güncelleyin.",
         "updateFailed": "{{host}} üzerindeki ayar güncellenemedi.",
         "thisComputer": "Bu bilgisayar",
-        "aRemoteServer": "uzak bir sunucu"
+        "aRemoteServer": "uzak sunucu"
       },
       "git": {
         "branchPrefixHostGitUsername": "{{host}} üzerindeki Git kullanıcı adı"
