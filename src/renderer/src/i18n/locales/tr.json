@@ -498,7 +498,10 @@
       "hostRowNamed": "{{device}} üzerinde barındırılıyor",
       "hostRow": "Başka bir cihazda barındırılıyor",
       "teammatePaneTitle": "{{name}} bilgisayarında aç",
-      "teammatePaneDescription": "{{name}} adlı kişinin tarayıcı sekmeleri kendi bilgisayarında görünür."
+      "teammatePaneDescription": "{{name}} adlı kişinin tarayıcı sekmeleri kendi bilgisayarında görünür.",
+      "unsavedInOtherWindowTitle": "Başka bir pencerede kaydedilmemiş değişiklikler",
+      "unsavedInOtherWindowBody": "Düzenlemelerinizi korumak için bu sekmeyi geri taşıyın veya burada yeni baştan başlamak için yeniden açın.",
+      "reopenHere": "Burada yeniden aç"
     },
     "navigation": {
       "back": "Geri",
@@ -3359,6 +3362,17 @@
           "performance": "performans",
           "startup": "başlangıç"
         }
+      },
+      "slackQuestionCards": {
+        "title": "Botlar için Slack soru kartları",
+        "description": "Bir öğe yanıtınızı beklediğinde botlar Slack'te bir kartla soru sorar.",
+        "kw": {
+          "slack": "slack",
+          "question": "soru",
+          "cards": "kartlar",
+          "bots": "botlar",
+          "items": "öğeler"
+        }
       }
     },
     "recoverServer": {
@@ -3948,7 +3962,8 @@
         "incompleteCode": "Bu eşleştirme kodu eksik veya kesilmiş görünüyor. Tam bağlantıyı kopyalayıp yeniden deneyin.",
         "expiredLink": "Bu erişim bağlantısının süresi doldu. Diğer ana makinede yeni bir bağlantı oluşturun.",
         "unsupportedVersion": "Bu erişim bağlantısı desteklenmeyen bir sürüm kullanıyor. Her iki cihazda da Orca'yı güncelleyin ve yeni bir bağlantı oluşturun.",
-        "incompatiblePayload": "Bu erişim bağlantısı geçersiz veya bu Orca sürümüyle uyumsuz. Diğer ana makinede yeni bir bağlantı oluşturun."
+        "incompatiblePayload": "Bu erişim bağlantısı geçersiz veya bu Orca sürümüyle uyumsuz. Diğer ana makinede yeni bir bağlantı oluşturun.",
+        "vpn": "VPN adresi"
       },
       "ensure": {
         "simulator": {
@@ -16151,7 +16166,8 @@
           "makeLocalDefault": "Yeni projeleri bu bilgisayarda aç",
           "updateArrow": "→ {{version}}",
           "sharedLinks_one": "Paylaşılıyor · {{count}} bağlantı",
-          "sharedLinks_other": "Paylaşılıyor · {{count}} bağlantı"
+          "sharedLinks_other": "Paylaşılıyor · {{count}} bağlantı",
+          "vpnTip": "Tailscale gibi bir VPN adresidir; bu nedenle iki bilgisayarın da aynı VPN'e bağlı olması gerekir."
         },
         "sshBulkRemove": {
           "removedCount": "{{count}} kaldırıldı",
@@ -17374,7 +17390,9 @@
             "operationRunChangedDescription": "İptal seçildikten sonra işlem değişti. Güncel durumunu kontrol edip tekrar deneyin.",
             "operationRunUnknown": "Hangi çalıştırmanın duraklatıldığı anlaşılamıyor, bu yüzden İptal burada kapalı. Kaynak Denetimi’ni yenileyin veya bir terminalde iptal edin.",
             "generateCommitFailed": "Commit mesajı oluşturulamadı",
-            "loadCommitsFailed": "Commit’ler yüklenemedi"
+            "loadCommitsFailed": "Commit’ler yüklenemedi",
+            "createPrIntentAutostashConflict": "Kaydedilmemiş değişiklikleriniz güncellenen dalla çakışıyor. Çakışmaları giderin, ardından PR oluşturmayı yeniden deneyin.",
+            "pullAutostashConflict": "Değişiklikler çekildi. Kaydedilmemiş değişiklikleriniz temiz biçimde yeniden uygulanamadı; stash'e kaydedildi."
           },
           "SourceControlAgentActionDialog": {
             "8e856842d1": "Seçilen ajan başlatılamadı.",
@@ -22162,7 +22180,15 @@
       "LinuxPackageInstallRecoveryCard": {
         "53c4b8e148": "Ayrıcalıklı kurulum isteğine yanıt veren kullanılabilir bir kimlik doğrulama ajanı yok.",
         "aa57fa4f80": "Komut kopyalandı. Orca'dan çıkın, {{value0}} paketini kurmak için bir sistem terminalinde çalıştırın, ardından Orca'yı yeniden açın.",
-        "b7e7c5bc95": "Orca, bu komutu oluşturduğu anda indirilen dosyayı sürüm meta verileriyle karşılaştırarak kontrol eder. Sistem paketinin kendisi imza kontrolünden geçirilmez ve Orca bu noktadan sonra dosya için garanti veremez."
+        "b7e7c5bc95": "Orca, bu komutu oluşturduğu anda indirilen dosyayı sürüm meta verileriyle karşılaştırarak kontrol eder. Sistem paketinin kendisi imza kontrolünden geçirilmez ve Orca bu noktadan sonra dosya için garanti veremez.",
+        "title": "Güncellemeyi elle yükle",
+        "body": "Orca'dan çıkın, ardından terminalde çalıştırın.",
+        "bodyCommandUnavailable": "Orca'dan çıkın, ardından paketi yükleyin.",
+        "copyCommand": "Komutu kopyala",
+        "showPackage": "Paketi göster",
+        "download": "İndir",
+        "downloadManually": "Elle indir",
+        "checking": "Kontrol ediliyor..."
       },
       "pr-check-counts": {
         "passingChip": "{{value0}} başarılı",
@@ -23556,7 +23582,12 @@
         "sendTemporarilyBlocked": "Şu anda gönderilemiyor — geçerli işlemin bitmesini bekleyin",
         "uploadNotSent": "Gönderilmedi: {{host}} ile bağlantı kurulamıyor.",
         "uploadHostUnreachable": "{{host}} ile bağlantı kurulamıyor.",
-        "uploadIncomplete": "{{name}} dosyasının yüklenmesi tamamlanmadı. {{reason}}"
+        "uploadIncomplete": "{{name}} dosyasının yüklenmesi tamamlanmadı. {{reason}}",
+        "uploadTooLarge": "{{name}} çok büyük (en fazla {{limit}})",
+        "uploadMissing": "{{name}} bulunamıyor",
+        "uploadUnreadable": "{{name}} okunamıyor",
+        "uploadOldHost": "{{host}} dosya alamıyor. Orca'yı bu bilgisayarda güncelleyin.",
+        "uploadMoreNotAttached": "{{count}} ek dosya eklenemedi"
       },
       "tool": {
         "exitCode": "çıkış {{value0}}",
@@ -24180,7 +24211,9 @@
         "tooLongToSave": "Kaydetmek için çok uzun. Kısaltın.",
         "tooLongToSaveQuoted": "Kaydetmek için çok uzun. Kısaltın veya alıntıyı kaldırın.",
         "sendAll": "Tümünü gönder",
-        "switchesTo": "{{agent}} ajanına geçer"
+        "switchesTo": "{{agent}} ajanına geçer",
+        "automationSender": "Otomasyon",
+        "couldNotSendRetryAfterTurn": "Gönderilemedi · bu turdan sonra yeniden deneyin"
       },
       "thought": "Düşündü",
       "thoughtForDuration": "{{duration}} boyunca düşündü",
@@ -25097,7 +25130,9 @@
         "continuesAt": "{{time}} itibarıyla devam eder",
         "switchAccountsAutomatically": "Hesapları otomatik olarak değiştir",
         "resumeOnReset": "Kullanım sıfırlandığında devam et",
-        "resumeOnResetAt": "Kullanım sıfırlandığında devam et ({{time}})"
+        "resumeOnResetAt": "Kullanım sıfırlandığında devam et ({{time}})",
+        "titleModelLimitHit": "{{model}} kullanım sınırına ulaşıldı",
+        "titleUnnamedModelLimitHit": "Model kullanım sınırına ulaşıldı"
       },
       "mcp": {
         "status": {
@@ -25778,7 +25813,13 @@
         "claudeArtifactToolSearchTokens": "tokenlar",
         "claudeArtifactToolTitle": "Claude Artifacts",
         "continueInTerminalButtonTitle": "“Terminalde devam et” düğmesini göster",
-        "continueInTerminalButtonSearchCli": "CLI"
+        "continueInTerminalButtonSearchCli": "CLI",
+        "backgroundCompactionToggleLabel": "Arka planda bağlam sıkıştırmayı aç/kapat",
+        "backgroundCompactionTitle": "Arka planda bağlam sıkıştırma",
+        "backgroundCompactionCopy": "Codex, Claude, Pi ve OpenCode 2.3.1+ içinde aracı çalışırken bağlam özetlerini hazırla. Önceden oluşturulan özetler, sohbet sıkıştırılmadan sona erse bile kullanım kotasına dahil edilir.",
+        "backgroundCompactionSearchCompact": "sıkıştır",
+        "backgroundCompactionSearchBackground": "arka plan",
+        "backgroundCompactionSearchContext": "bağlam"
       },
       "voice": {
         "dictationLanguage": {
@@ -28317,7 +28358,9 @@
       "historyCannotMove": "{{agent}} kullanım hakkı doldu ancak bu sohbet başka bir hesapta devam edemez. Başka bir hesap kullanmak için yeni bir sohbet başlatın.",
       "onwardMoved": "{{from}} hesabında oturum açık değil. {{to}} hesabına geçildi.",
       "onwardStopped": "{{from}} hesabında oturum açık değil ve kullanıma hazır başka bir {{agent}} hesabı yok. Devam etmek için {{from}} hesabında oturum açın.",
-      "staysOnProfile": "Bu sohbet {{from}} profilinde kalır. Yeni sohbetler {{to}} kullanır."
+      "staysOnProfile": "Bu sohbet {{from}} profilinde kalır. Yeni sohbetler {{to}} kullanır.",
+      "allCoolingDownModel": "Kayıtlı {{agent}} hesaplarının tümünde {{model}} kullanımı tükendi. Bu sohbet, hesaplardan biri sıfırlandığında devam edecek.",
+      "allCoolingDownUnnamedModel": "Kayıtlı {{agent}} hesaplarının tümünde bu modelin kullanımı tükendi. Bu sohbet, hesaplardan biri sıfırlandığında devam edecek."
     },
     "automaticSwitch": {
       "saveFailed": "Otomatik hesap değiştirme kaydedilemedi",
@@ -31960,7 +32003,18 @@
       "yourComputer": "bilgisayarınız",
       "reachDiscord": "Discord'da {{name}} olarak paylaşım yap",
       "reachTelegram": "Telegram'da {{name}} olarak paylaşım yap",
-      "reachLark": "Feishu / Lark üzerinde {{name}} olarak paylaşım yap"
+      "reachLark": "Feishu / Lark üzerinde {{name}} olarak paylaşım yap",
+      "titleManyGroups": "{{name}} öğesine {{count}} grup erişim izni verilsin mi?",
+      "titleManyRoles": "{{name}} öğesine {{count}} rol erişim izni verilsin mi?",
+      "titleMixed": "{{name}} öğesine erişim izni verilsin mi?",
+      "confirmApproveOwnerOnly": "İstemlerini yalnızca siz onaylayabilirsiniz",
+      "confirmApproveOnlyOne": "İstemlerini yalnızca siz ve {{person}} onaylayabilirsiniz",
+      "confirmApproveOnlyInvited": "İstemlerini yalnızca siz ve davet ettiğiniz kişiler onaylayabilir",
+      "confirmRoleScope": "{{server}} sunucusunda {{roles}} rolüne sahip olan herkes — sonradan eklenenler de dahil — {{name}}'e soru sorabilir.",
+      "confirmGroupScopeOne": "{{groups}} içindeki herkes, DM'den değil o grupta @mention yaparak {{name}}'e soru sorabilir.",
+      "confirmGroupScopeMany": "{{groups}} içindeki herkes, DM'den değil bu gruplarda @mention yaparak {{name}}'e soru sorabilir.",
+      "onlyYouApprove": "İstem gönderirse yalnızca siz onaylayabilirsiniz",
+      "peopleOrOwnerApprove": "İstem gönderirse yalnızca siz ve davet ettiğiniz kişiler onaylayabilir"
     },
     "automations": {
       "failed": "Başarısız",
@@ -33345,7 +33399,8 @@
       "removeAllPrompt": "{{count}} kişinin tümü kaldırılsın mı?",
       "removeAllPrompt_one": "{{count}} kişi kaldırılsın mı?",
       "removeAllPrompt_other": "{{count}} kişinin tümü kaldırılsın mı?",
-      "showLess": "Daha az göster"
+      "showLess": "Daha az göster",
+      "addSelected": "{{count}} öğe ekle"
     },
     "deepLink": {
       "missing": "Bu sohbet bu bilgisayarda açık değil.",
@@ -34401,7 +34456,19 @@
       "whoCanAsk": {
         "peopleIn": "{{org}} içindeki kişiler",
         "outsiders": "{{org}} içindeki diğer herkese yalnızca sahibin veya davet edilen kişilerin soru sorabileceği bildirilir.",
-        "notYet": "{{org}} içinden kişi eklemek için {{service}} bağlantısını yenileyin."
+        "notYet": "{{org}} içinden kişi eklemek için {{service}} bağlantısını yenileyin.",
+        "groupTag": "Grup",
+        "addOneGroup": "1 grup ekle",
+        "addManyGroups": "{{count}} grup ekle",
+        "loadFailedWithGroups": "{{service}} üzerinden kişiler veya gruplar yüklenemedi. Yeniden deneyin.",
+        "searchInWithGroups": "{{org}} içinde grup veya kişi ara",
+        "groupsHeading": "{{service}} grupları",
+        "addPeopleOrGroups": "Kişi veya grup ekle",
+        "noMatchWithGroups": "“{{query}}” ile eşleşen grup veya kişi yok",
+        "noMatchWithGroupsDetail": "{{name}}'in bulunduğu gruplar ve {{org}} içinde gördüğü kişiler burada görünür.",
+        "outsidersWithGroups": "{{org}} içinde {{groups}} dışında kalan herkese yalnızca sahibin veya davet edilen kişilerin soru sorabileceği bildirilir.",
+        "groupNoteOne": "{{groups}} içindeki herkes o grupta @mention yaparak {{name}}'e soru sorabilir. Ona doğrudan mesaj gönderemez veya işlemleri onaylayamaz.",
+        "groupNoteMany": "{{groups}} içindeki herkes bu gruplarda @mention yaparak {{name}}'e soru sorabilir. Ona doğrudan mesaj gönderemez veya işlemleri onaylayamaz."
       },
       "connection": {
         "diagnosticsCopied": "Tanılama verileri panoya kopyalandı",
@@ -34429,7 +34496,10 @@
         "adminLinkCopied": "Yönetici onay bağlantısı panoya kopyalandı",
         "adminLinkCopyFailed": "Yönetici onay bağlantısı kopyalanamadı",
         "appNotEnabled": "Uygulama etkinleştirilmedi",
-        "appNotEnabledDetail": "Doğrudan mesajların veya <code>@{{name}}</code> etiketlemelerinin çalışması için {{org}} içindeki bir kuruluş yöneticisinin {{name}} adlı botu etkinleştirmesi gerekir."
+        "appNotEnabledDetail": "Doğrudan mesajların veya <code>@{{name}}</code> etiketlemelerinin çalışması için {{org}} içindeki bir kuruluş yöneticisinin {{name}} adlı botu etkinleştirmesi gerekir.",
+        "cantSendReplies": "Yanıt gönderilemiyor",
+        "cantSendRepliesDetail": "“Uygulama olarak mesaj gönder” seçeneği açılıp yayımlanana kadar {{name}}, {{service}} üzerinden yanıt gönderemez.",
+        "openPermissions": "{{service}} izinlerini aç"
       }
     },
     "toolOauth": {
@@ -35569,7 +35639,10 @@
       "moveFailedTitle": "Çalışma alanı pencereye taşınamadı",
       "reparentedTitle": "{{name}} üst öğesiyle birlikte {{window}} penceresine taşındı",
       "moveFailedNoActiveWorkspace": "Yeni pencereye taşımadan önce bir çalışma alanı seçin",
-      "moveFailedArchived": "Arşivlenmiş çalışma alanları yeni pencerede açılamaz"
+      "moveFailedArchived": "Arşivlenmiş çalışma alanları yeni pencerede açılamaz",
+      "moveFailedUnsavedBrowserPage": "Bu pencerede kaydedilmemiş tarayıcı değişiklikleri var",
+      "moveFailedOtherWindowUnsavedBrowserPage": "Başka bir pencerede kaydedilmemiş tarayıcı değişiklikleri var",
+      "moveAnywayAction": "Yine de taşı"
     }
   },
   "ownership": {
