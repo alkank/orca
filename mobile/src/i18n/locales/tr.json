@@ -508,7 +508,11 @@
       "attachedImage": "Ekli görsel",
       "openImageHint": "Görseli tam boyutta açar",
       "pastedImage": "Yapıştırılan görsel",
-      "imageCount": "{{count}} görsel"
+      "imageCount": "{{count}} görsel",
+      "imageUnavailable": "Görsel yüklenemedi",
+      "imageRetry": "Görsel yüklenemedi · Yeniden denemek için dokunun",
+      "imageLoading": "Görsel yükleniyor…",
+      "retryImageHint": "Yeniden yüklemeyi dener"
     },
     "nativeChatToolLine": {
       "added": "Eklendi",
@@ -671,7 +675,9 @@
       "queueChangedMove": "Bu kuyruk değişti. Mesajı taşımayı yeniden deneyin.",
       "reconnectToEdit": "Düzenlemek için yeniden bağlanın.",
       "sendFailedWaitForAgent": "Gönderilemedi — ajan bitirdiğinde yeniden denemek için Gönder’e dokunun",
-      "stoppedBeforeSent": "Gönderilmeden önce durduruldu"
+      "stoppedBeforeSent": "Gönderilmeden önce durduruldu",
+      "couldNotSend": "Gönderilemedi",
+      "couldNotSendRetryAfterTurn": "Gönderilemedi · bu turdan sonra yeniden deneyin"
     },
     "offlineQueue": {
       "failed": "Gönderilemedi — yeniden denemek için Gönder'e dokunun",
@@ -839,7 +845,6 @@
     "toolRun": {
       "list": "{{value0}} ve {{value1}}",
       "liveBrowserOnce": "Tarayıcıyı kullanıyor",
-      "liveBrowserTimes_one": "Tarayıcı {{count}} kez kullanılıyor",
       "liveBrowserTimes_other": "Tarayıcı {{count}} kez kullanılıyor",
       "liveFileChange_one": "{{count}} dosya düzenleniyor",
       "liveFileChange_other": "{{count}} dosya düzenleniyor",
@@ -856,7 +861,6 @@
       "liveSubAgentActivity_one": "{{count}} ajan çalıştırılıyor",
       "liveSubAgentActivity_other": "{{count}} ajan çalıştırılıyor",
       "liveTodoListOnce": "Plan güncelleniyor",
-      "liveTodoListTimes_one": "Plan {{count}} kez güncelleniyor",
       "liveTodoListTimes_other": "Plan {{count}} kez güncelleniyor",
       "liveUnknown_one": "{{count}} komut çalıştırılıyor",
       "liveUnknown_other": "{{count}} komut çalıştırılıyor",
@@ -865,7 +869,6 @@
       "pair": "{{value0}} ve {{value1}}",
       "separator": ", ",
       "settledBrowserOnce": "Tarayıcıyı kullandı",
-      "settledBrowserTimes_one": "Tarayıcı {{count}} kez kullanıldı",
       "settledBrowserTimes_other": "Tarayıcı {{count}} kez kullanıldı",
       "settledFileChange_one": "{{count}} dosya düzenlendi",
       "settledFileChange_other": "{{count}} dosya düzenlendi",
@@ -882,7 +885,6 @@
       "settledSubAgentActivity_one": "{{count}} ajan çalıştırıldı",
       "settledSubAgentActivity_other": "{{count}} ajan çalıştırıldı",
       "settledTodoListOnce": "Plan güncellendi",
-      "settledTodoListTimes_one": "Plan {{count}} kez güncellendi",
       "settledTodoListTimes_other": "Plan {{count}} kez güncellendi",
       "settledUnknown_one": "{{count}} komut çalıştırıldı",
       "settledUnknown_other": "{{count}} komut çalıştırıldı",
@@ -926,7 +928,18 @@
       "windowWeeklyModel": "haftalık model",
       "switchAccount": "Hesap değiştir",
       "accounts": "Hesaplar",
-      "accountUnavailable": "Bu sohbet başka bir hesaba taşınamaz. Bunun yerine sohbeti başka bir ajana devredin."
+      "accountUnavailable": "Bu sohbet başka bir hesaba taşınamaz. Bunun yerine sohbeti başka bir ajana devredin.",
+      "title": "Kullanım sınırı",
+      "titleSession": "Oturum sınırı",
+      "titleWeekly": "Haftalık sınır",
+      "titleWeeklyModel": "Haftalık model sınırı",
+      "titleCredits": "Ek kullanım sınırı",
+      "metaReset": "Sıfırlanma",
+      "metaResets": "{{time}} tarihinde sıfırlanır",
+      "metaLimitedAccount": "{{account}} · {{time}}",
+      "autoContinue": "Otomatik devam",
+      "autoContinueAt": "{{time}} saatinde otomatik devam et",
+      "autoContinueFailed": "Otomatik devam ayarı değiştirilemedi. Yeniden deneyin."
     },
     "useImageUpload": {
       "attachFailed": "Eklenemedi",
@@ -1635,6 +1648,28 @@
       "headOnly": "Yalnızca başlangıç gösteriliyor. Kalanını yüklemek için yeniden açın.",
       "asked": "İstenen",
       "answer": "Yanıt"
+    },
+    "liveRail": {
+      "title": "Şu anda çalışıyor",
+      "failedSection": "Başarısız",
+      "planSection": "Plan",
+      "planProgress": "{{value0}} / {{value1}} tamamlandı",
+      "tasksSection": "Arka planda",
+      "workersSection": "Ajanlar",
+      "stopAll": "Tümünü durdur",
+      "asks": "Sizi bekliyor: {{value0}}",
+      "working": "Çalışıyor",
+      "failed": "Başarısız",
+      "failedCount": "{{count}} başarısız",
+      "needsYou": "Sizi bekliyor",
+      "needYouCount": "{{count}} öğe sizi bekliyor",
+      "running": "Çalışıyor",
+      "commandCount_one": "{{count}} komut",
+      "commandCount_other": "{{count}} komut",
+      "taskCount_one": "{{count}} görev",
+      "taskCount_other": "{{count}} görev",
+      "workerCount_one": "{{count}} ajan",
+      "workerCount_other": "{{count}} ajan"
     }
   },
   "common": {
@@ -1961,7 +1996,9 @@
       "noProjectsYet": "Henüz proje yok"
     },
     "newWorktreeModal": {
-      "remoteRepository": "Uzak repository"
+      "remoteRepository": "Uzak repository",
+      "agentDetectionFailed": "Yüklü ajanlar kontrol edilemedi",
+      "agentDetectionPending": "Yüklü ajanlar kontrol ediliyor…"
     },
     "newWorktreeModalDrawers": {
       "agent": "Ajan",
@@ -2932,6 +2969,10 @@
     "mediaPreview": {
       "noPlayableMedia": "Bu dosyada oynatılabilir medya yok",
       "tooLarge": "{{max}} MB’den büyük dosyalar mobilde önizlenemez"
+    },
+    "filePreviewShare": {
+      "preparing": "Dosya paylaşım için hazırlanıyor…",
+      "retry": "Paylaşımı yeniden dene"
     }
   },
   "home": {
@@ -2985,7 +3026,9 @@
       "usage": "Kullanım",
       "agents": "Ajanlar",
       "bots": "Botlar",
-      "chooseComputer": "{{desktop}}, başka bir masaüstü seçin"
+      "chooseComputer": "{{desktop}}, başka bir masaüstü seçin",
+      "more": "Daha fazla",
+      "activity": "Etkinlik"
     },
     "usage": {
       "active": "Etkin",
@@ -3060,6 +3103,10 @@
       "title": "Başlat",
       "sideChatWith": "Yan sohbet başlat",
       "allBots": "Tüm botlar"
+    },
+    "more": {
+      "tasksNeedsComputer": "Görevlerini görmek için bir bilgisayara bağlanın",
+      "settings": "Ayarlar"
     }
   },
   "hooks": {
@@ -8620,7 +8667,8 @@
         "fileOutside": "{{path}} bu botun klasöründe değil",
         "automation": "Otomasyon",
         "automationOn": "Bu öğe için ajanı uyandıracak",
-        "watchingPr": "PR #{{number}} izleniyor"
+        "watchingPr": "PR #{{number}} izleniyor",
+        "fileInOtherWorkspace": "{{path}} bu botun klasöründe değil. Dosyayı kendi çalışma alanının Dosyalar bölümünden açın."
       },
       "open": {
         "failed": "Bu öğe açılamadı.",
@@ -10095,5 +10143,53 @@
     "claudeUnrenderableContent": "Claude, Orca’nın henüz görüntüleyemediği içerik gönderdi",
     "commandNotStarted": "Komut henüz başlamadı.",
     "piDialogTooLarge": "Pi çok büyük veya açık iletişim kutusu sınırını aşan bir iletişim kutusu istedi, bu nedenle Orca bunu iptal etti."
+  },
+  "workspaceRepos": {
+    "defaults": "Proje varsayılanları",
+    "load": "Depolar yüklenemedi. Yeni oluşturulanlar proje varsayılanlarını kullanır.",
+    "retry": "Yeniden dene",
+    "title": "Depolar",
+    "baseLabel": "Taban",
+    "base": "{{repo}} için temel dal",
+    "default": "Varsayılan dal"
+  },
+  "taskReview": {
+    "repos": "Depolar",
+    "conflict": "Çakışma",
+    "new": "İzlenmiyor",
+    "both": "Hazırlanmış + hazırlanmamış",
+    "staged": "Hazırlanmış",
+    "modified": "Hazırlanmamış",
+    "noDiff": "Metin önizlemesi kullanılamıyor",
+    "retry": "Yeniden dene",
+    "summary": "Depolar {{repos}} · Değişiklikler {{files}}",
+    "unavailable": "Kullanılabilir çalışma kopyası yok",
+    "clean": "Temiz"
+  },
+  "activity": {
+    "access": {
+      "title": "{{person}}, {{bot}}'a soru sormak istiyor",
+      "state": "Erişim isteği"
+    },
+    "options": {
+      "clearRead": "Okunmuşları temizle"
+    },
+    "sections": {
+      "updates": "Güncellemeler"
+    },
+    "empty": {
+      "itemsFailed": "Bazı bot öğeleri yüklenemedi",
+      "retry": "Yeniden dene",
+      "caughtUp": "Güncelsiniz",
+      "pairComputer": "Etkinlikleri burada görmek için bir bilgisayar eşleştirin.",
+      "loading": "Etkinlik yükleniyor…",
+      "noComputerBody": "Bir bilgisayar bağlandığında etkinlikler burada görünür.",
+      "noUnread": "Okunmamış etkinlik yok",
+      "body": "İlginiz gereken ajanlar, tamamlanan turlar ve bot istekleri burada görünür."
+    },
+    "filter": {
+      "unread": "Okunmamış",
+      "all": "Tümü"
+    }
   }
 }
