@@ -4727,7 +4727,8 @@
       "closeFailedPinned": "Bu sekmeyi burada kapatmak için önce bilgisayarınızda sabitlemeyi kaldırın.",
       "chatNameEmpty": "Sohbet adı boş olamaz",
       "chatRenameChangedElsewhere": "Sohbet başka bir yerde yeniden adlandırıldı.",
-      "chatRenameNotConfirmed": "Tekrar deneyin."
+      "chatRenameNotConfirmed": "Tekrar deneyin.",
+      "terminalRenameNotConfirmed": "Yeniden denemeden önce terminalin mevcut adını kontrol edin."
     },
     "useContentCreateActions": {
       "browserCommandFailed": "Tarayıcı komutu çalıştırılamadı",
@@ -10174,6 +10175,15 @@
         "peopleIn": "{{org}} içindeki kişiler",
         "noMatchWithGroups": "“{{query}}” ile eşleşen grup veya kişi bulunamadı"
       }
+    },
+    "sendTask": {
+      "menu": "Bota gönder…",
+      "title": "Yeni sohbette bota gönder",
+      "note": "Ne yapmasını istiyorsunuz?",
+      "send": "Gönder",
+      "moreWorkspaceActions": "Daha fazla çalışma alanı işlemi",
+      "notSent": "Bu, {{bot}} botuna gönderilemedi. Yeniden deneyin.",
+      "unavailable": "{{bot}} şu anda bunu alamaz. Başka bir bot seçin."
     }
   },
   "sidebar": {
