@@ -33755,7 +33755,11 @@
       "composioKeyCantCreateSessions": "Bu Composio anahtarı oturum oluşturamıyor. {{permission}} izni gerekir.",
       "composioKeyNeedsPermission": "Bu Composio anahtarında bir izin eksik. {{permission}} izni gerekir.",
       "composioKeyMissingPermission": "Bu Composio anahtarında Orca'nın ihtiyaç duyduğu bir izin eksik.",
-      "itemsReadOnly": "Bu Orca, öğelerinizi en son değiştiren sürümden daha eski. Öğeleri düzenlemek için Orca'yı güncelleyin."
+      "itemsReadOnly": "Bu Orca, öğelerinizi en son değiştiren sürümden daha eski. Öğeleri düzenlemek için Orca'yı güncelleyin.",
+      "toolsChanged": "Düzenleyici açıldıktan sonra araçlar değişti. Kaydetmeden önce düzenleyiciyi kapatıp yeniden açın.",
+      "mcpServerGone": "Bu sunucu artık bu makinede bulunmuyor.",
+      "mcpServerNameTaken": "Bu makinede {{name}} adlı bir sunucu zaten var.",
+      "mcpServerStale": "Düzenleyici açıldıktan sonra bu sunucu değişti. Kaydetmeden önce düzenleyiciyi yeniden açın."
     },
     "google": {
       "signInRun": {
@@ -34005,7 +34009,8 @@
         "noKeyring": "Bu bilgisayarda sistem anahtar zinciri yok, bu nedenle Orca burada bir oturum açma bilgisini kaydedemez.",
         "denied": "Erişime izin verilmedi.",
         "expired": "Oturum açmanın süresi doldu. Yeniden deneyin.",
-        "couldNotSignIn": "Oturum açılamadı. Yeniden deneyin."
+        "couldNotSignIn": "Oturum açılamadı. Yeniden deneyin.",
+        "forServer": "{{server}}: {{message}}"
       },
       "lostLogin": "Kayıtlı oturum açma bilgisi veya anahtar eksik"
     },
