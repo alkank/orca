@@ -7066,7 +7066,8 @@
             "hostTerminalCap": "Bu ana makine zaten Orca'nın izin verdiği en yüksek sayıda terminali çalıştırıyor. Artık ihtiyacınız olmayan bir terminali kapatıp tekrar deneyin.",
             "copyErrorDetails": "Hata ayrıntılarını kopyala",
             "wslBridgeDistroMissing": "Bu projenin dosyaları o dağıtımda. Dağıtımı kaldırdıysanız yeniden yükleyin veya içe aktarın ya da projeyi Orca'dan kaldırın.",
-            "connectHost": "Bağlan"
+            "connectHost": "Bağlan",
+            "hostStoppedIdle": "Bu ana makine boşta kaldığı için durdu. Yeniden başlatmak için çalışma alanını açın veya bir terminal başlatın."
           },
           "TerminalProcessExitOverlay": {
             "capacityTitle": "Git Bash konsol sınırına ulaşıldı",
@@ -30611,7 +30612,8 @@
       "tooLargeRunHistoryStep": "Bir seferde daha az proje taşıyın veya artık ihtiyaç duymadığınız otomasyonları silin: çalıştırma geçmişleri de silinir.",
       "tooLargeDetailsStep": "Bunun büyük kısmı notlar ve inceleme yorumları gibi çalışma alanı ayrıntıları. Bir seferde daha az proje taşıyın veya önce artık ihtiyaç duymadığınız çalışma alanlarını silin.",
       "tooLargeTabsStep": "Bir seferde daha az proje taşıyın veya önce kullanılmayan sekmeleri kapatıp eski terminal geçmişini temizleyin.",
-      "tooLargeStep": "Bir seferde daha az proje taşıyın."
+      "tooLargeStep": "Bir seferde daha az proje taşıyın.",
+      "notMainWindow": "WSL ana makinesine taşıma işlemi Orca’nın ana penceresinde başlatılır. Bu proje ayrı bir pencerede açıksa önce ana pencereye geri taşıyın."
     },
     "step": {
       "preparing": "Hazırlanıyor",
@@ -30815,7 +30817,13 @@
       "cannotMoveWhy": "Orca artık WSL projelerini Windows'tan açmıyor ve bu proje olduğu gibi {{distro}} ana makinesine taşınamıyor. Nedenini ve ne yapabileceğinizi görün veya Orca'dan kaldırın. Dosyalarınız olduğu yerde kalır.",
       "triesFailed": "Projeleri {{distro}} ana makinesine taşıma denemeleri sonuçsuz kaldı.",
       "moveToDrive": "Windows sürücünüze taşı…",
-      "workspaceMoveInSettings": "Orca artık WSL içindeki klasörleri Windows'tan açmıyor. Bu çalışma alanını kullanmaya devam etmek için proje ayarlarında “Proje çalışma zamanı” altında Windows sürücünüze taşıyın. Klasörü bir WSL terminalinde de açabilir veya Orca'dan kaldırabilirsiniz (dosyaları WSL'de kalır)."
+      "workspaceMoveInSettings": "Orca artık WSL içindeki klasörleri Windows'tan açmıyor. Bu çalışma alanını kullanmaya devam etmek için proje ayarlarında “Proje çalışma zamanı” altında Windows sürücünüze taşıyın. Klasörü bir WSL terminalinde de açabilir veya Orca'dan kaldırabilirsiniz (dosyaları WSL'de kalır).",
+      "mainWindowWhy": "Orca artık WSL projelerini Windows üzerinden açmıyor. {{distro}} ana makinesine taşıma işlemi ana pencerede başlatılır. Önce “{{action}}” seçeneğini belirleyin. Dosyalarınız yerinde kalır.",
+      "notInstalledWhy": "WSL artık {{distro}} dağıtımını yüklü olarak göstermediği için Orca bu dağıtımdaki projeleri açamıyor. Dağıtımı aynı adla yeniden yüklerseniz Tekrar kontrol et seçeneğini belirleyin. Aksi hâlde bu kaydı Orca’dan kaldırabilirsiniz.",
+      "driveProjectRefusalPaired": "Bu çalışma alanı başka bir bilgisayardaki {{distro}} dağıtımında. Orca artık o bilgisayarda çalışma alanını Windows üzerinden açmıyor. O bilgisayarda çalışma alanını Orca’dan kaldırın (dosyaları {{distro}} içinde kalır) veya bir WSL terminalinden açın.",
+      "driveRefusalPaired": "Başka bir bilgisayarda {{distro}} üzerinden açılan Windows sürücüsündeki projeler çevrimdışı. O bilgisayarda projeleri Windows sürücüsündeki yollarından açın veya Orca’dan kaldırın.",
+      "refusalPaired": "Başka bir bilgisayarda Windows üzerinden açılan {{distro}} içindeki projeler çevrimdışı. O bilgisayarda projeleri {{distro}} ana makinesine taşıyın veya Orca’dan kaldırın. {{distro}} WSL 1 kullanıyorsa önce o bilgisayarda şu komutla dönüştürün: {{command}}",
+      "removeNotInstalled": "Bu işlem yalnızca {{name}} kaydını Orca’dan kaldırır. Dosyalar, WSL’nin artık yüklü olarak göstermediği {{distro}} dağıtımındaydı."
     },
     "typingLock": {
       "title": "Proje taşıma işlemi tamamlanıyor…",
