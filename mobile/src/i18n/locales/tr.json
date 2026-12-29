@@ -3315,7 +3315,10 @@
       "pinsNotSaved": "Sabitlemeler kaydedilemedi",
       "unpinnedOne": "{{name}} sabitlemesi kaldırıldı",
       "cantReachMany": "{{count}} bilgisayar yanıt vermiyor. Yeniden bağlandıklarında botları görünür.",
-      "allBots": "Tüm botlar"
+      "allBots": "Tüm botlar",
+      "viewAll": "Tümünü görüntüle",
+      "viewAllNeedsYou": "{{title}}: tümünü görüntüle, {{asks}}, {{bots}}",
+      "searchNeedsYou": "İlginizi bekleyenlerde ara"
     },
     "computers": {
       "pairComputer": "Bir bilgisayar eşleştir"
@@ -7034,7 +7037,8 @@
       "noMatchingRuns": "Eşleşen çalıştırma yok",
       "needsNewerOrca": "Otomasyonları burada çalıştırmak için gerekli",
       "agentVerificationNeedsNewerOrca": "Bu projenin ajanlarını denetlemek daha yeni bir sürüm gerektirir.",
-      "once": "Bir kez"
+      "once": "Bir kez",
+      "automationGone": "Bu otomasyon artık mevcut değil"
     },
     "orphanIssues": {
       "hostReselection": "Bu otomasyonu çalıştırmadan önce düzenleyin ve ana bilgisayarını yeniden seçin.",
@@ -9257,7 +9261,8 @@
       "hostOffline": "{{bot}} botunun bilgisayarı çevrimdışı",
       "errors": {
         "notFound": "Bu webhook silindi.",
-        "unavailable": "Webhook'lar şu anda kullanılamıyor."
+        "unavailable": "Webhook'lar şu anda kullanılamıyor.",
+        "goneOrNotShared": "Bu webhook silindi veya sizinle paylaşılmıyor."
       },
       "calls": {
         "run": "çalıştırma #{{number}}",

@@ -4678,7 +4678,8 @@
         "creatingWorktree": "Worktree oluşturuluyor…",
         "fetchingBaseBranch": "Temel branch getiriliyor…",
         "checkingVmEnvironment": "Sanal makine ortamı denetleniyor…",
-        "vmChecksFailed": "Ortam denetimleri başarısız oldu"
+        "vmChecksFailed": "Ortam denetimleri başarısız oldu",
+        "creatingNewWorkspace": "Yeni çalışma alanı oluşturuluyor"
       },
       "duplicatePairedServers": {
         "ambiguousSameServer": "{{value0}} ve {{value1}}, iki kez eşleştirilmiş aynı sunucudur. Ayarlar > Uzak Orca Sunucuları bölümünden birini kaldırın."
@@ -4995,7 +4996,8 @@
           "branch": "önceki: {{branch}}",
           "mr": "önceki: MR !{{number}}",
           "pr": "önceki: PR #{{number}}"
-        }
+        },
+        "setupChangedDuringCreate": "Kurulum betiği veya çalıştırma ayarı başka bir yerde değiştirildi. Kontrol edip çalışma alanını yeniden oluşturun."
       },
       "useGlobalFileDrop": {
         "38c9f034ff": "Bırakılan dosyalar yüklenemedi.",
@@ -25713,7 +25715,10 @@
         "updateHostToSwitchAgents": "Geçiş yapmak için {{host}} üzerinde daha yeni bir sürüm gerekiyor",
         "hostOff": "{{host}} üzerinde henüz ajan değiştirilemiyor",
         "serverOff": "Bu sunucuda henüz ajan değiştirilemiyor",
-        "hostUnreachable": "{{host}} ile bağlantı kurulamadığı için şu anda ajan değiştirilemiyor"
+        "hostUnreachable": "{{host}} ile bağlantı kurulamadığı için şu anda ajan değiştirilemiyor",
+        "clearUnconfirmed": "Orca, bekleyen ajan değişikliğinin iptal edildiğini doğrulayamadı. Sohbeti kontrol edin.",
+        "clearFailed": "Bekleyen ajan değişikliği iptal edilemedi.",
+        "saveFailed": "Ajan değişikliği kaydedilemedi. Tekrar deneyin."
       },
       "attachment": {
         "preview": "Eki önizle"
@@ -26369,7 +26374,8 @@
             "whisperTiny": "En küçük indirme. Dikteyi denemek için iyi.",
             "whisperTurbo": "En çok dil, yaklaşık 100. GPU olmadan yavaş.",
             "senseVoice": "Hızlı. Çince, Japonca ve Korece için.",
-            "nemotron": "Arapça, Hintçe ve Japonca dahil {{languages}} dil."
+            "nemotron": "Arapça, Hintçe ve Japonca dahil {{languages}} dil.",
+            "qwen3Asr": "Kantonca ve Hintçe dahil {{languages}} dili otomatik olarak algılar."
           }
         },
         "vocabulary": {
