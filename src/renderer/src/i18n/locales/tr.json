@@ -30860,7 +30860,8 @@
       "chatsStay": "Mevcut sohbetler bu bilgisayarda kalır. Bu projedeki yeni sohbetler WSL ana makinesinde başlar.",
       "browserLoginsConflict": "Ana makinenin tarayıcı profili zaten kullanımda olduğundan tarayıcı oturumları aktarılmayacak. Taşımadan sonra ana makinenin tarayıcı sekmelerinde yeniden oturum açın.",
       "browserLoginsNotCarried": "Tarayıcı oturumları bu ana makineye aktarılmayacak. Taşımadan sonra ana makinenin tarayıcı sekmelerinde yeniden oturum açın.",
-      "relayedPhones": "Başka bir bilgisayar üzerinden bağlanan telefonlar taşımadan sonra bu projeleri görmeyecek."
+      "relayedPhones": "Başka bir bilgisayar üzerinden bağlanan telefonlar taşımadan sonra bu projeleri görmeyecek.",
+      "staysUsable": "Bu sırada bu projeleri Windows üzerinden kullanmaya devam edebilirsiniz."
     },
     "cancel": "İptal",
     "progress": {
