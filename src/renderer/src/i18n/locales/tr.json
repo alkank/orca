@@ -1214,6 +1214,9 @@
         "insert": "Ekle",
         "codeBlock": "Kod bloğu",
         "math": "Matematik"
+      },
+      "tableCellCheckbox": {
+        "label": "Onay kutusunun durumunu değiştir"
       }
     },
     "markdownPreview": {
@@ -34149,7 +34152,9 @@
       "composioKeyCantCreateSessions": "Bu Composio anahtarı oturum oluşturamıyor. {{permission}} izni gerekir.",
       "composioKeyNeedsPermission": "Bu Composio anahtarında bir izin eksik. {{permission}} izni gerekir.",
       "composioKeyMissingPermission": "Bu Composio anahtarında Orca'nın ihtiyaç duyduğu bir izin eksik.",
-      "itemsReadOnly": "Bu Orca, öğelerinizi en son değiştiren sürümden daha eski. Öğeleri düzenlemek için Orca'yı güncelleyin."
+      "itemsReadOnly": "Bu Orca, öğelerinizi en son değiştiren sürümden daha eski. Öğeleri düzenlemek için Orca'yı güncelleyin.",
+      "agentDisabledWithAlternatives": "Bu bilgisayarda “{{agent}}” bot ajanı, Ajanlar ayarlarında devre dışı bırakılmış. Kullanılabilir ajanlar: {{agents}}.",
+      "agentDisabledNoAlternatives": "Bu bilgisayarda “{{agent}}” bot ajanı, Ajanlar ayarlarında devre dışı bırakılmış. Şu anda bu bilgisayarda çalıştırılabilecek bir bot ajanı yok."
     },
     "google": {
       "signInRun": {
@@ -37330,7 +37335,8 @@
     "workspacePortStopFailed": "Süreç durdurulamadı.",
     "workspacePortHostMismatch": "Bu bağlantı noktası, çalışma alanının çalıştığı ana makineden farklı bir ana makinede bulundu. Önce yeniden tarayın.",
     "workspacePortSshStopUnsupported": "SSH ana makinesindeki süreçleri durdurma henüz desteklenmiyor.",
-    "workspacePortNotOnServer": "Bu çalışma alanı bu sunucuda çalışmıyor."
+    "workspacePortNotOnServer": "Bu çalışma alanı bu sunucuda çalışmıyor.",
+    "gitLabJobTraceHeadOmitted": "[İş günlüğünün tamamı yüklenemeyecek kadar büyük olduğundan önceki kayıtlar atlandı.]"
   },
   "ports": {
     "relayedForwards": {
