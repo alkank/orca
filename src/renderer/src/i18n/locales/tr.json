@@ -36418,7 +36418,8 @@
       "theirs": "{{name}} tarafından önerilen sürüm",
       "wordsGo": "{{name}} tarafından eklenen “{{words}}” kaldırılır.",
       "today": "Bugünkü satır",
-      "declines": "{{name}} tarafından iletilen istek reddedilir."
+      "declines": "{{name}} tarafından iletilen istek reddedilir.",
+      "about": "{{what}} (isteyen: {{name}})"
     }
   },
   "plugins": {
